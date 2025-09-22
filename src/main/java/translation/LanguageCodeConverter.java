@@ -40,6 +40,7 @@ public class LanguageCodeConverter {
             while (iterator.hasNext()) {
                 String line = iterator.next();
                 List<String> words = Arrays.asList(line.split(" "));
+
                 languageCodeToLanguage.put(words.get(1), words.get(0));
                 languageToLanguageCode.put(words.get(0), words.get(1));
             }
